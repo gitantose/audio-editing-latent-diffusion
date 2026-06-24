@@ -1,0 +1,12 @@
+torch
+        torchaudio
+        numpy
+        soundfile
+        datasets
+        matplotlib
+        diffusers
+        transformers
+        accelerate
+        safetensors
+        jupyter
+        ipython
